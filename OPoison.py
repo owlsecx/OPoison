@@ -14,7 +14,7 @@
 # ║   Author   : khaled.s.haddad                                             ║
 # ║   Website  : owlsec.org                                                  ║
 # ║   Version  : 1.0                                                         ║
-# ║   License  : MIT                                                         ║
+# ║   License  : GPL-2.0                                                     ║
 # ║   Platform : Debian Linux / OwlOS                                        ║
 # ║                                                                          ║
 # ╚══════════════════════════════════════════════════════════════════════════╝
@@ -1753,7 +1753,7 @@ def show_help():
         row(f"  {cmd:<38} {desc}", C.CYAN)
 
     hline()
-    row(f"  OPoison {VERSION}  •  {WEBSITE}  •  MIT License", C.DIM)
+    row(f"  OPoison {VERSION}  •  {WEBSITE}  •  GPL-2.0", C.DIM)
     print(color("╚" + "═" * (W-2) + "╝", C.CYAN))
     print()
 
