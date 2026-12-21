@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OPoison
+GenericName=ARP Spoof & MITM Detector
+Comment=Detect ARP poisoning and MITM attacks: live monitor, ARP scan, baseline and gateway guardian
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OPoison; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=ONet;
+Keywords=OPoison;owlsec;security;arp;mitm;network;
+StartupNotify=true
