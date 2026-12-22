@@ -8,7 +8,7 @@ version = "1.0"
 description = "ARP spoof & MITM detection engine — real-time ARP cache-poisoning and man-in-the-middle monitor, ARP network scanner and table cross-checker, passive multi-protocol packet sniffer, gateway guardian, OUI/vendor and VM-MAC lookups, risk scoring, baseline comparison, alerting, session logging and JSON/CSV export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-2.0" }
+license = { text = "GPL-2.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["arp", "arp-spoofing", "mitm", "detection", "sniffer", "gateway", "network-forensics", "scapy", "owlsec"]
 classifiers = [
