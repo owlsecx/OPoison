@@ -5,7 +5,7 @@
 # comparison, alerting and session logging, with JSON/CSV export. Requires scapy
 # and root for the live modules.
 
-__version__ = "1.0"
+__version__ = "2.0.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-2.0"
